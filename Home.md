@@ -1,7 +1,7 @@
 **IN PROGRESS**
 
 Playing around with regularization parameter c in mltools.py- should test ~10 values per algorithm
-- Not currently working when C<=0.5 -Python throwing error
+- Not currently working when C<0.6 -Python throwing error
 - Looking into data scaling/standardization (4.3.1, http://scikit-learn.org/stable/modules/preprocessing.html#preprocessing) as a possible source of this error
 
 **TO-DO LIST**
